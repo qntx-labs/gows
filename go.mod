@@ -1,9 +1,9 @@
 module github.com/qntx/gows
 
-go 1.23.8
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/qntx/golog v0.2.2
 )
 
